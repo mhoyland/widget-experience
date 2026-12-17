@@ -12810,6 +12810,232 @@
     "group": 2
   },
   {
+    "name": "attribute-label",
+    "manifest": {
+      "name": "attribute-label",
+      "label": "Attribute Label",
+      "type": "widget",
+      "version": "1.1.0",
+      "exbVersion": "1.21.0",
+      "author": "Custom",
+      "description": "Add text labels to the map from feature attributes or free text. Choose the layer, fields and style first, then click features (or right-click with Map Context Menu) to place labels. Edit, move, undo and redo labels in the widget. Labels sit on the Draw widget's layer and are restored by Save Experience State.",
+      "copyright": "",
+      "license": "MIT",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 300,
+        "height": 600
+      },
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ]
+    },
+    "i18nLabel": {
+      "en": "Attribute Label"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/attribute-label/",
+    "icon": "widgets/attribute-label/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "coordinate-point",
+    "manifest": {
+      "name": "coordinate-point",
+      "label": "Coordinate Point",
+      "type": "widget",
+      "version": "6.1.0",
+      "exbVersion": "1.21.0",
+      "author": "Custom Widget",
+      "license": "MIT",
+      "description": "Add, edit and manage WGS84 coordinate points on a map, with pick-on-map, CSV import/export, label styling and Map Context Menu hand-off.",
+      "defaultSize": {
+        "width": 400,
+        "height": 560
+      },
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "settingDependency": [
+        "jimu-arcgis"
+      ],
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ]
+    },
+    "i18nLabel": {
+      "en": "Coordinate Point"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/coordinate-point/",
+    "icon": "widgets/coordinate-point/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "label-builder",
+    "manifest": {
+      "name": "label-builder",
+      "label": "Label Builder",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "Custom Widget",
+      "description": "Add attribute-driven text labels to the map at runtime, with optional scaling with the map, scale visibility, click-to-label, saving on the device and JSON export/import.",
+      "defaultSize": {
+        "width": 300,
+        "height": 640
+      },
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "settingDependency": [
+        "jimu-arcgis"
+      ],
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ]
+    },
+    "i18nLabel": {
+      "en": "Label Builder"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/label-builder/",
+    "icon": "widgets/label-builder/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "map-context-menu",
+    "manifest": {
+      "name": "map-context-menu",
+      "label": "Map Context Menu",
+      "type": "widget",
+      "version": "2.4.0",
+      "exbVersion": "1.21.0",
+      "author": "Custom",
+      "description": "Always-on right-click context menu for an Experience Builder Map widget, with copy, zoom, centre, Google Street View, open-widget, Coordinate Point, What's Here and Attribute Label hand-off actions.",
+      "copyright": "",
+      "license": "MIT",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 1,
+        "height": 1
+      },
+      "translatedLocales": [
+        "en"
+      ],
+      "properties": {}
+    },
+    "i18nLabel": {
+      "en": "Map Context Menu"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/map-context-menu/",
+    "icon": "widgets/map-context-menu/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "nearmap-imagery",
+    "manifest": {
+      "name": "nearmap-imagery",
+      "label": "Nearmap Imagery",
+      "type": "widget",
+      "version": "1.0.1",
+      "exbVersion": "1.21.0",
+      "author": "Custom Widget",
+      "license": "MIT",
+      "description": "Show Nearmap aerial imagery on a map, choose from the capture dates at the map centre, and swipe between two dates. Inspired by the BGT Devhub / Esri Australia Nearmap widget.",
+      "defaultSize": {
+        "width": 300,
+        "height": 560
+      },
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "settingDependency": [
+        "jimu-arcgis"
+      ],
+      "properties": {},
+      "translatedLocales": [
+        "en"
+      ]
+    },
+    "i18nLabel": {
+      "en": "Nearmap Imagery"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/nearmap-imagery/",
+    "icon": "widgets/nearmap-imagery/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "planet-imagery",
+    "manifest": {
+      "name": "planet-imagery",
+      "label": "Planet Imagery",
+      "type": "widget",
+      "version": "1.21.0",
+      "exbVersion": "1.21.0",
+      "author": "Planet Labs PBC (modified)",
+      "description": "Browse Planet Mosaics and search daily PlanetScope scenes, streamed to the map as tiles. Modified from planetlabs/experience-builder-planet-widget: Tasking removed and updated for Experience Builder 1.21.",
+      "copyright": "Copyright 2026 Planet Labs PBC",
+      "license": "http://www.apache.org/licenses/LICENSE-2.0",
+      "properties": {},
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "settingDependency": [
+        "jimu-arcgis"
+      ],
+      "dataActions": [
+        {
+          "name": "search-area",
+          "label": "Search Planet imagery here",
+          "uri": "data-actions/useAsSearchArea",
+          "icon": "runtime/assets/icons/search-area.svg"
+        }
+      ],
+      "translatedLocales": [
+        "en"
+      ],
+      "defaultSize": {
+        "width": 300,
+        "height": 560
+      }
+    },
+    "i18nLabel": {
+      "en": "Planet Imagery"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/planet-imagery/",
+    "icon": "widgets/planet-imagery/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "print-export-widget",
     "manifest": {
       "name": "print-export-widget",
@@ -12875,7 +13101,7 @@
       "name": "save-experience-state",
       "label": "Save Experience State",
       "type": "widget",
-      "version": "1.21.0",
+      "version": "1.21.2",
       "exbVersion": "1.21.0",
       "author": "",
       "description": "Save, restore, export and import the experience state (page, views, window, map extent and layer visibility), with named states kept in browser local storage and automatic last-session restore.",
@@ -12929,6 +13155,43 @@
     "i18nDescription": {},
     "uri": "widgets/simple/",
     "icon": "widgets/simple/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "whats-here",
+    "manifest": {
+      "name": "whats-here",
+      "label": "What's Here",
+      "type": "widget",
+      "version": "1.11.0",
+      "exbVersion": "1.21.0",
+      "author": "Custom",
+      "description": "Click a point on the map, or right-click and choose What's here? in the Map Context Menu, to list the features of every visible layer at that location, or in the polygon of an area layer at that point.",
+      "copyright": "",
+      "license": "MIT",
+      "dependency": [
+        "jimu-arcgis"
+      ],
+      "defaultSize": {
+        "width": 360,
+        "height": 520
+      },
+      "properties": {
+        "canConsumeDataAction": true
+      },
+      "translatedLocales": [
+        "en"
+      ]
+    },
+    "i18nLabel": {
+      "en": "What's Here"
+    },
+    "i18nDescription": {
+      "en": null
+    },
+    "uri": "widgets/whats-here/",
+    "icon": "widgets/whats-here/icon.svg",
     "order": 700,
     "group": 7
   }
